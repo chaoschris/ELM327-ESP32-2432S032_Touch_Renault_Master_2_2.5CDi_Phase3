@@ -1,6 +1,6 @@
 # Renault Master II 2.5 dCi (146 HP) – ESP32 OBD2 Touch Dashboard
 
-🇩🇪 **[Deutsche Version (README.md)](README.md)**
+🇩🇪 **[Deutsch (README.md)](README.md)** | 🇬🇧 **English (README_EN.md)**
 
 A compact real-time OBD2 auxiliary gauge based on an **ESP32-2432S032C** (3.2" IPS display with capacitive GT911 touchscreen) designed for the **Renault Master II Phase 3 (2.5 dCi, 146 HP / 107 kW, engine code G9U 632, model year 2008)** equipped with a **Bosch EDC16** engine control unit.
 
@@ -44,7 +44,7 @@ The dashboard connects wirelessly via Bluetooth Classic to a standard **ELM327 O
 
 | Component | Function | GPIO |
 | :--- | :--- | :--- |
-| **Display (ST7789)** | Backlight (`TFT_BL`) | `27` |
+| **Display (ST789)** | Backlight (`TFT_BL`) | `27` |
 | | Data/Command (`TFT_DC`) | `2` |
 | | Chip Select (`TFT_CS`) | `15` |
 | | SPI Clock (`TFT_SCK`) | `14` |
